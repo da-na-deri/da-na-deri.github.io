@@ -166,10 +166,9 @@ about_content: | # this will include new lines to allow paragraphs
     <p>
       I am a PhD student in Statistics at
       <a href="https://www.ceremade.dauphine.fr/">CEREMADE</a>,
-      <a href="https://dauphine.psl.eu/">Université Paris Dauphine – PSL</a>,
-      supervised by Prof. Christian P. Robert and Dr. Kaniav Kamary. I joined
-      CEREMADE in September 2024. Before that, I completed an MSc in Data Science
-      and a BSc in Mathematics.
+      <a href="https://dauphine.psl.eu/">Université Paris Dauphine – PSL</a>.
+      I joined CEREMADE in September 2024. Before that, I completed an MSc in
+      Data Science and a BSc in Mathematics.
     </p>
   </section>
 
